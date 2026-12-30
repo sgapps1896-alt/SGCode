@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "android_play_store_link": "",
+  "ios_app_store_link": "",
+  "categories": [
+    {
+      "id": "bts",
+      "name": "BTS",
+      "packs": "categories/bts.json",
+      "pack_count": 12
+    },
+    {
+      "id": "baby",
+      "name": "Baby",
+      "packs": "categories/baby.json",
+      "pack_count": 17
+    }
+  ]
+}
