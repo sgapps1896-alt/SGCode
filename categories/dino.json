@@ -4,6 +4,358 @@
       "identifier": "408",
       "name": "Dino 1",
       "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker01.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker02.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker03.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker04.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker05.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker06.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker07.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker08.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker09.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker10.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker11.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker12.webp",
+          "emojis": [
+            "😀"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "409",
+      "name": "Dino 2",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker13.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker14.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker15.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker16.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker17.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker18.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker19.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker20.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker01.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker02.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker03.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker04.webp",
+          "emojis": [
+            "😀"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "410",
+      "name": "Dino 3",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker05.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker06.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker07.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker08.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker09.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker10.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker11.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker12.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker13.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker14.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker15.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker16.webp",
+          "emojis": [
+            "😀"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "411",
+      "name": "Dino 4",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker07.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker08.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker09.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker10.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker11.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker12.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker13.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker14.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker15.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker16.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker17.webp",
+          "emojis": [
+            "😀"
+          ]
+        },
+        {
+          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker18.webp",
+          "emojis": [
+            "😀"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "412",
+      "name": "Dino 5",
+      "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/tray.png",
       "image_data_version": "1",
       "avoid_cache": false,
@@ -103,7 +455,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "413",
+      "name": "Dino 6",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": false,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/sticker16.webp",
           "emojis": [
@@ -121,23 +489,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "409",
-      "name": "Dino 2",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": false,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/414/sticker19.webp",
           "emojis": [
@@ -209,7 +561,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "414",
+      "name": "Dino 7",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/415/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": false,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/415/sticker11.webp",
           "emojis": [
@@ -245,23 +613,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "410",
-      "name": "Dino 3",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/415/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": false,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/415/sticker17.webp",
           "emojis": [
@@ -315,7 +667,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "415",
+      "name": "Dino 8",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/416/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": false,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/416/sticker06.webp",
           "emojis": [
@@ -369,23 +737,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "411",
-      "name": "Dino 4",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/416/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": false,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/416/sticker15.webp",
           "emojis": [
@@ -425,256 +777,8 @@
       ]
     },
     {
-      "identifier": "412",
-      "name": "Dino 5",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker01.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker02.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker03.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker04.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker05.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker06.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker07.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker08.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker09.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker10.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker11.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker12.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker13.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker14.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker15.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker16.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker17.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker18.webp",
-          "emojis": [
-            "😀"
-          ]
-        }
-      ]
-    },
-    {
-      "identifier": "413",
-      "name": "Dino 6",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker19.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/417/sticker20.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker01.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker02.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker03.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker04.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker05.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker06.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker07.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker08.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker09.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker10.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker11.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker12.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker13.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker14.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker15.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/sticker16.webp",
-          "emojis": [
-            "😀"
-          ]
-        }
-      ]
-    },
-    {
-      "identifier": "414",
-      "name": "Dino 7",
+      "identifier": "416",
+      "name": "Dino 9",
       "publisher": "SG Apps",
       "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/408/tray.png",
       "image_data_version": "1",
@@ -775,7 +879,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "417",
+      "name": "Dino 10",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/409/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/409/sticker12.webp",
           "emojis": [
@@ -793,23 +913,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "415",
-      "name": "Dino 8",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/409/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/409/sticker15.webp",
           "emojis": [
@@ -881,7 +985,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "418",
+      "name": "Dino 11",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/410/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/410/sticker07.webp",
           "emojis": [
@@ -917,23 +1037,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "416",
-      "name": "Dino 9",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/410/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/410/sticker13.webp",
           "emojis": [
@@ -987,7 +1091,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "419",
+      "name": "Dino 12",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/sticker02.webp",
           "emojis": [
@@ -1041,23 +1161,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "417",
-      "name": "Dino 10",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/sticker11.webp",
           "emojis": [
@@ -1093,7 +1197,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "420",
+      "name": "Dino 13",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/411/sticker17.webp",
           "emojis": [
@@ -1165,23 +1285,7 @@
           "emojis": [
             "😀"
           ]
-        }
-      ]
-    },
-    {
-      "identifier": "418",
-      "name": "Dino 11",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/412/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
+        },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/412/sticker09.webp",
           "emojis": [
@@ -1199,7 +1303,23 @@
           "emojis": [
             "😀"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "identifier": "421",
+      "name": "Dino 14",
+      "publisher": "SG Apps",
+      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/412/tray.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "animated_sticker_": true,
+      "category": "Dino",
+      "stickers": [
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/412/sticker12.webp",
           "emojis": [
@@ -1286,94 +1406,6 @@
         },
         {
           "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker06.webp",
-          "emojis": [
-            "😀"
-          ]
-        }
-      ]
-    },
-    {
-      "identifier": "419",
-      "name": "Dino 12",
-      "publisher": "SG Apps",
-      "tray_image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/tray.png",
-      "image_data_version": "1",
-      "avoid_cache": false,
-      "publisher_email": "",
-      "publisher_website": "",
-      "privacy_policy_website": "",
-      "license_agreement_website": "",
-      "animated_sticker_": true,
-      "category": "Dino",
-      "stickers": [
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker07.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker08.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker09.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker10.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker11.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker12.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker13.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker14.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker15.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker16.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker17.webp",
-          "emojis": [
-            "😀"
-          ]
-        },
-        {
-          "image_file": "https://raw.githubusercontent.com/sgapps1896-alt/SG-Code/refs/heads/main/6/413/sticker18.webp",
           "emojis": [
             "😀"
           ]
