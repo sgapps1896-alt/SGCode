@@ -4,16 +4,10 @@
   "ios_app_store_link": "",
   "categories": [
     {
-      "id": "bts",
-      "name": "BTS",
-      "packs": "categories/bts.json",
-      "pack_count": 12
-    },
-    {
-      "id": "baby",
-      "name": "Baby",
-      "packs": "categories/baby.json",
-      "pack_count": 17
+      "id": "dino",
+      "name": "Dino",
+      "packs": "categories/dino.json",
+      "pack_count": 10
     }
   ]
 }
